@@ -1,0 +1,6 @@
+httpx[http2,socks]
+curl-cffi
+playwright
+pillow
+pyyaml
+cryptography
